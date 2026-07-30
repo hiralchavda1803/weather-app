@@ -55,7 +55,7 @@ A responsive and user-friendly Weather Application built using HTML, CSS, and Ja
 
 ## 🖼️ Images
 
-![img1](imges/ss-1.png)
-![img2](imges/ss-2.png)
-![img3](imges/ss-3.png)
+![img1](images/ss-1.png)
+![img2](images/ss-2.png)
+![img3](images/ss-3.png)
 
