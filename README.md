@@ -1,1 +1,61 @@
-"# weather-app" 
+## ⛅ Weather App
+
+A responsive and user-friendly Weather Application built using HTML, CSS, and JavaScript.Real-time weather data from the WeatherAPI.
+
+## 🚀 Features
+🔍 Search weather by city name
+
+🌡️ Current temperature
+
+📍 City & country information
+
+🕒 Local date and time
+
+🌥️ Weather condition
+
+💧 Humidity
+
+🍃 Wind speed
+
+🌨️ Cloud percentage
+
+🌅 Background image changes according to weather 
+
+📱 Responsive design
+
+
+## 🛠️ Technologies Used
+
+- HTML
+
+- CSS
+
+- JavaScript
+
+- Weather App
+
+
+## 📂 Project Structure
+
+📁 HTML
+
+- index.HTML
+
+📁 CSS
+
+- style.css 
+
+📁 JavaScript
+
+- script.js 
+
+📁 imges
+
+
+
+## 🖼️ Images
+
+![img1](imges/ss-1.png)
+![img2](imges/ss-2.png)
+![img3](imges/ss-3.png)
+
