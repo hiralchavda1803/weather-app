@@ -54,22 +54,22 @@ document.querySelector('button').onclick = function () {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather2.png')";
             }
 
-        
+
             else if (data.current.condition.code >= 1012 && data.current.condition.code <= 1027) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather3.png')";
             }
 
-            
+
             else if (data.current.condition.code >= 1030 && data.current.condition.code <= 1048) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather4.png')";
             }
 
-         
+
             else if (data.current.condition.code >= 1072 && data.current.condition.code <= 1072) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather5.png')";
             }
 
-        
+
             else if (data.current.condition.code >= 1150 && data.current.condition.code <= 1171) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather6.png')";
             }
@@ -78,22 +78,22 @@ document.querySelector('button').onclick = function () {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather7.png')";
             }
 
-      
+
             else if (data.current.condition.code >= 1180 && data.current.condition.code <= 1195) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather8.png')";
             }
 
-           
+
             else if (data.current.condition.code >= 1069 && data.current.condition.code <= 1069) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather9.png')";
             }
 
-         
+
             else if (data.current.condition.code >= 1198 && data.current.condition.code <= 1207) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather10.png')";
             }
 
-          
+
             else if (data.current.condition.code >= 1066 && data.current.condition.code <= 1066) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather11.png')";
             }
@@ -102,17 +102,17 @@ document.querySelector('button').onclick = function () {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather12.png')";
             }
 
-  
+
             else if (data.current.condition.code >= 1210 && data.current.condition.code <= 1225) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather13.png')";
             }
 
-          
+
             else if (data.current.condition.code >= 1240 && data.current.condition.code <= 1258) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather14.png')";
             }
 
-         
+
             else if (data.current.condition.code >= 1273 && data.current.condition.code <= 1282) {
                 document.querySelector(".wapper").style.backgroundImage = "url('images/weather15.png')";
             }
